@@ -64,7 +64,7 @@ jobs:
           # ini_path: # optional, default is DEFAULT
 
       - name: SARIF Courier
-        uses: falc0nTech/SARIFCourier@5f5e90a6efcfb9eb8740b71243e4aad9b4e1398a
+        uses: falc0nTech/SARIFCourier@06c6058fc2f8f3bb5262528dafbf2610cc363e65
         with:
           # Path to the SARIF file to process.
           sarif_file: ./results.sarif # default is results.sarif
