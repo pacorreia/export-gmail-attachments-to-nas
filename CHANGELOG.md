@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.9](https://github.com/pacorreia/export-gmail-attachments-to-nas/compare/v1.1.8...v1.1.9) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** restore solid-js 1.x and patch npm vulnerabilities ([73b8124](https://github.com/pacorreia/export-gmail-attachments-to-nas/commit/73b8124321630d9c0989247e3c18a4a7dbdae66a))
+
 ## [1.1.8](https://github.com/pacorreia/export-gmail-attachments-to-nas/compare/v1.1.7...v1.1.8) (2026-11-15)
 
 
