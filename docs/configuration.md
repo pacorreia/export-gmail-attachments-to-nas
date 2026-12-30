@@ -1,5 +1,11 @@
 # Configuration
 
+## Frontend source builds
+
+Use Node.js 24 as specified in the root `.nvmrc` (run `nvm use` from the repository root if using nvm). Before building the Go binary, run `npm ci` and `npm run build` in `internal/web/frontend` to generate the embedded frontend.
+
+The temporary `parse5` override forces ESM-only version 8.1.1 across a major dependency boundary. Node 24 supports the `require(ESM)` usage in `babel-plugin-jsx-dom-expressions`; remove the override once that plugin supports `parse5` 8.1.1 or later.
+
 ## Google OAuth2 setup
 
 The service uses Google OAuth2 to access Gmail on behalf of your accounts. You need a Google Cloud project with the Gmail API enabled.

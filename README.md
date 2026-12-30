@@ -50,12 +50,16 @@ See [docs/configuration.md](docs/configuration.md) for details on setting up Goo
 
 ## Building from source
 
-Go 1.22+ is required. No C compiler or CGO needed (uses a pure-Go SQLite driver).
+Go 1.22+ and Node.js 24 (see the root `.nvmrc`) are required. No C compiler or CGO needed (uses a pure-Go SQLite driver). Build the frontend before the Go binary so it can be embedded:
 
 ```bash
+nvm use # optional, if using nvm
+(cd internal/web/frontend && npm ci && npm run build)
 go build -o server ./cmd/server
 SECRET_KEY=changeme GOOGLE_CLIENT_ID=x GOOGLE_CLIENT_SECRET=x ./server
 ```
+
+The temporary `parse5` override uses ESM-only version 8.1.1 across a major dependency boundary; Node 24 supports the build plugin's `require(ESM)` usage. Remove the override once `babel-plugin-jsx-dom-expressions` supports `parse5` 8.1.1 or later.
 
 ## Web UI pages
 
