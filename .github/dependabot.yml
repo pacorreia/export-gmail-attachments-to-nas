@@ -15,6 +15,10 @@ updates:
     commit-message:
       prefix: "deps(npm)"
     open-pull-requests-limit: 10
+    ignore:
+      # vite-plugin-solid 2.x and the app code only support Solid 1.x
+      - dependency-name: "solid-js"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
